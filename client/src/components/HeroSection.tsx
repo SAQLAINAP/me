@@ -223,7 +223,7 @@ const HeroSection = () => {
                 Browse projects
               </a>
               <a
-                href="Saqlain-resume-25.pdf"
+                href="Saqlain-resume-26.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="pill pill--ink"

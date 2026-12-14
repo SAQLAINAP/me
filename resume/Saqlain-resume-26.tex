@@ -1,0 +1,234 @@
+%-------------------------
+% Resume in LaTeX
+% Based on Jake Gutierrez's template (https://github.com/jakegut/resume), MIT License
+%-------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{iftex}
+\ifPDFTeX
+  \input{glyphtounicode}
+\fi
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.65in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-6pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+\titlespacing*{\section}{0pt}{10pt}{8pt}
+
+% Ensure that generated pdf is machine readable/ATS parsable
+\ifPDFTeX
+  \pdfgentounicode=1
+\fi
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-4pt}
+}
+
+% Heading with a single italic line under it (no right-hand entry)
+\newcommand{\resumeSubheadingShort}[3]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #2} \\
+      \textit{\small#3} & \\
+    \end{tabular*}\vspace{-4pt}
+}
+
+% Heading with one line only
+\newcommand{\resumeSubheadingSingle}[2]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.0\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textit{\small #2} \\
+    \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}, itemsep=4pt, parsep=0pt, topsep=5pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in, itemsep=-1pt, topsep=3pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-3pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Saqlain Ahmed P} \\ \vspace{2pt}
+    \small \href{https://github.com/saqlainap}{github.com/saqlainap} $|$
+    \href{https://linkedin.com/in/saqlain-ahmed-p-sap}{linkedin.com/in/saqlain-ahmed-p-sap} $|$
+    +91-9113859851 $|$
+    \href{mailto:saqlainahmed302@gmail.com}{saqlainahmed302@gmail.com}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Dayananda Sagar College of Engineering, Bangalore}{2022 -- 2026}
+      {B.E. in Artificial Intelligence and Machine Learning}{CGPA: 9.25/10.0}
+  \resumeSubHeadingListEnd
+
+%-----------CERTIFICATIONS-----------
+\section{Certifications}
+  \resumeSubHeadingListStart
+    \resumeSubheadingShort
+      {Cloud Native Computing Foundation (CNCF)}{2025}
+      {Kubernetes Cloud Native Associate (KCNA) Certified}
+    \resumeSubheading
+      {The Coding School (QbitxQbit)}{2024 -- 2025}
+      {Quantum Computing: Algorithms, Cryptography, AI, Cirq, Qiskit, QNLP, QML}{Google-IBM Scholar}
+  \resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section{Skills}
+ \begin{itemize}[leftmargin=0in, label={}]
+    \small{\item{
+     \textbf{Languages}{: C++, Python, JavaScript, TypeScript, SQL, Bash} \\
+     \textbf{Tools}{: Git, Docker, Kubernetes, Postman, CI/CD, Linux, GitHub Actions, n8n, Grafana, Prometheus} \\
+     \textbf{Frameworks}{: React, Next.js, Node.js, Express, FastAPI, Tailwind, Bootstrap, Flask, GraphQL} \\
+     \textbf{Cloud/DB}{: MongoDB, Azure, AWS, Firebase, PostgreSQL, REST APIs, Supabase, Redis, ChromaDB} \\
+     \textbf{AI/LLM}{: RAG, Agentic Systems, Voice AI, MCP, Lyzr Agent Studio, OpenAI, Anthropic and Gemini APIs, Groq} \\
+     \textbf{Soft Skills}{: Public Speaking, Leadership, Problem-Solving, Collaboration, Communication}
+    }}
+ \end{itemize}
+ \vspace{-6pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Lyzr AI}{Oct 2026 -- Present}
+      {Forward Deployed Engineer (FDE)}{Bangalore, India}
+      \resumeItemListStart
+        \resumeItem{Took AI agents from development to production for 3 enterprise clients, owning each deployment end to end.}
+        \resumeItem{Proactively built internal automation workflows and an employee onboarding hub, a directory-style site for navigating the organization's tools and features; also supported the FDE Collective, Lyzr's sister community for forward deployed engineers.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Plivo}{Feb 2026 -- Oct 2026}
+      {Forward Deployed Engineer (FDE)}{Bangalore, India}
+      \resumeItemListStart
+        \resumeItem{Developed AI-driven communication systems: an IVR platform and agentic query-resolution chatbot for enterprise workflows.}
+        \resumeItem{Built an internal RAG-based knowledge system with ingestion pipelines and n8n automations, improving EDA efficiency by 25\%.}
+        \resumeItem{Independently benchmarked 8 voice AI vendors (Deepgram, AssemblyAI, Speechmatics, Cartesia, Fish Audio, Inworld, Gnani, Vapi) against real Plivo PSTN calls, verifying vendor-published WER, latency, and cost claims under production conditions.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Kroolo-AI}{July -- Nov 2025}
+      {Product Dev \& Engineering Intern}{Bangalore}
+      \resumeItemListStart
+        \resumeItem{Built a policy analyzer/generator from scratch, processing 40+ policies at 90\%+ accuracy, cutting manual review time by 40\%.}
+        \resumeItem{Contributed to Enterprise Search features on the Kroolo Platform, improving search response times by 30\%.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {GetCreatr AI}{May -- July 2025}
+      {Prompt Engineering Intern}{Bangalore}
+      \resumeItemListStart
+        \resumeItem{Developed and deployed 5 end-to-end AI full-stack applications using advanced prompting techniques, generating \$3,000+ in client revenue.}
+        \resumeItem{Built portfolio projects on Creatr platform and assisted client engagements to improve app outreach.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{PoliGap} $|$ \emph{FastAPI, Next.js, GraphQL, Portkey, Supabase, OAuth}}{2025}
+          \resumeItemListStart
+            \resumeItem{AI-powered compliance and contract analysis system detecting risks, policy gaps, and deviations in minutes with automated redlining workflows.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Bail Reckoner} $|$ \emph{MongoDB, Express.js, React.js, Node.js}}{2024}
+          \resumeItemListStart
+            \resumeItem{Legal-tech platform auto-estimating bail using IPC, BNS, BSS, cutting legal review by 85\%; includes AI legal assistant and multilingual support.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Architectural AI Agent} $|$ \emph{React, TypeScript, Gemini AI, Supabase}}{2025}
+          \resumeItemListStart
+            \resumeItem{Generates automated floor plans, material estimations, and cost breakdowns; integrates NBC/BBMP/Vastu compliance checks with Supabase persistence.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{SafeClick} $|$ \emph{Python, Flask, NVIDIA Maverick, SERPAPI, Docker}}{2025}
+          \resumeItemListStart
+            \resumeItem{Real-time phishing detection engine with sub-10s analysis using NVIDIA Meta Maverick; Docker-deployed for scalable cross-browser performance.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------ACHIEVEMENTS-----------
+\section{Achievements}
+ \begin{itemize}[leftmargin=0in, label={}]
+    \small{\item{
+     \textbf{Technical}{: Winner: TGB $\times$ Kroolo Future of Work AI Hackathon $\cdot$ Kaspersky SkyHack Pan-India $\cdot$ GetCreatr Vibe Coding Showdown $\cdot$ Intercontinental AI Hackathon (2024--25). Finalist: Genesis Vibe Coding $\cdot$ Quant-A-Maze $\cdot$ Smart India Hackathon $\cdot$ TON HackerHouse $\cdot$ SideTrip AI Hackathon} \\
+     \textbf{Entrepreneurial}{: Winner: WeSrijan by Welingkar WeSchool of Management (2024). Finalist: Algorand India Accelerator $\cdot$ Conquest (BITS Pilani) $\cdot$ Xartup Fellowship (2023)}
+    }}
+ \end{itemize}
+ \vspace{-6pt}
+
+%-----------VOLUNTEERING-----------
+\section{Volunteering}
+  \resumeSubHeadingListStart
+    \resumeSubheadingSingle
+      {Member, PointBlank}{2022 -- 2023}
+      \resumeItemListStart
+        \resumeItem{Organized technical workshops and community outreach programs for university students.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\end{document}

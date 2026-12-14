@@ -74,7 +74,7 @@ const AboutSection = () => {
     { icon: <FaDice />,         label: 'Cards' },
   ];
 
-  const RESUME_URL = `${import.meta.env.BASE_URL}Saqlain-resume-25.pdf`;
+  const RESUME_URL = `${import.meta.env.BASE_URL}Saqlain-resume-26.pdf`;
 
   return (
     <section id="about" className="py-24 relative bg-ivory">

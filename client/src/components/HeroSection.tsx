@@ -147,7 +147,7 @@ const HeroSection = () => {
                   <div className="text-center leading-none">
                     <div className="text-[8px] font-mono tracking-widest opacity-70">STATUS</div>
                     <div className="mt-1 text-base font-condensed">OPEN</div>
-                    <div className="text-[8px] font-mono tracking-widest opacity-70">TO&nbsp;WORK</div>
+                    <div className="text-[8px] font-mono tracking-widest opacity-70">TO&nbsp;COLLAB</div>
                   </div>
                 </motion.div>
 
@@ -263,7 +263,7 @@ const HeroSection = () => {
               <div className="text-center leading-none">
                 <div className="text-[10px] font-mono tracking-widest opacity-70">STATUS</div>
                 <div className="mt-1 text-[clamp(1.25rem,2vw,2rem)] font-condensed">OPEN</div>
-                <div className="text-[10px] font-mono tracking-widest opacity-70">TO&nbsp;WORK</div>
+                <div className="text-[10px] font-mono tracking-widest opacity-70">TO&nbsp;COLLAB</div>
               </div>
             </motion.div>
 

@@ -3,7 +3,7 @@
  * Montgomery-style: lime bg, ink border, rotating asterisk between items.
  */
 const ITEMS = [
-  'AVAILABLE FOR VOICE-AI WORK',
+  'SHIPPING AI AGENTS TO PRODUCTION',
   'FORWARD DEPLOYED ENGINEER @ LYZR AI',
   'CNCF SHUBHRA KAR SCHOLAR 2026',
   'BUILDING AT THE EDGE',

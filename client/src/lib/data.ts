@@ -58,12 +58,24 @@ export const cloudAndDb = [
 
 export const experiences = [
   {
-    position: 'Forward Deployed Engineer (FDE) Intern',
+    position: 'Forward Deployed Engineer (FDE)',
+    company: 'Lyzr AI',
+    location: 'Bangalore',
+    period: 'Oct 2026 – Present',
+    responsibilities: [
+      'Took <span class="font-semibold">AI agents from development to production</span> for 3 enterprise clients, owning each deployment end to end',
+      'Proactively built <span class="font-semibold">internal automation workflows</span> and an employee onboarding hub — a directory-style site for navigating the organization\'s tools and features',
+      'Supported the <span class="font-semibold">FDE Collective</span>, Lyzr\'s sister community for forward deployed engineers'
+    ],
+    skills: ['AI Agents', 'Agentic Systems', 'Enterprise Deployment', 'Automation', 'Lyzr Agent Studio']
+  },
+  {
+    position: 'Forward Deployed Engineer (FDE)',
     company: 'Plivo',
     location: 'Bangalore',
-    period: 'Feb 2026 – Present',
+    period: 'Feb 2026 – Oct 2026',
     responsibilities: [
-      'Developing <span class="font-semibold">AI-driven communication systems</span> — an IVR platform and an agentic query-resolution chatbot for enterprise workflows',
+      'Developed <span class="font-semibold">AI-driven communication systems</span> — an IVR platform and an agentic query-resolution chatbot for enterprise workflows',
       'Built an internal <span class="font-semibold">RAG-based knowledge system</span> with ingestion pipelines and n8n automations — improving internal EDA efficiency by 25%',
       'Independently benchmarked <span class="font-semibold">8 voice AI vendors</span> (Deepgram, AssemblyAI, Speechmatics, Cartesia, Fish Audio, Inworld, Gnani, Vapi) against real Plivo PSTN calls — verifying vendor-published WER, latency and cost claims under production conditions'
     ],

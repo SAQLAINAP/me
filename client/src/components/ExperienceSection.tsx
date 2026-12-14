@@ -1,13 +1,14 @@
 import { motion } from 'framer-motion';
 import type { JSX } from 'react';
 import {
-  FaMicrophoneAlt, FaBrain, FaBolt, FaCode, FaRocket, FaBullseye,
+  FaMicrophoneAlt, FaBrain, FaBolt, FaCode, FaRocket, FaBullseye, FaRobot,
 } from 'react-icons/fa';
 import { experiences } from '@/lib/data';
 
 /* Per-company visual: icon + card tint. Falls back to a neutral cream card
    with a code icon if the company key isn't in the map. */
 const COMPANY_ICON: Record<string, JSX.Element> = {
+  'Lyzr AI':                      <FaRobot />,
   'Plivo':                        <FaMicrophoneAlt />,
   'Kroolo AI':                    <FaBrain />,
   'GetCreatr AI':                 <FaBolt />,
@@ -16,7 +17,8 @@ const COMPANY_ICON: Record<string, JSX.Element> = {
   'PointBlank':                   <FaBullseye />,
 };
 const COMPANY_TINT: Record<string, string> = {
-  'Plivo':                        'bg-lime',
+  'Lyzr AI':                      'bg-lime',
+  'Plivo':                        'bg-gold',
   'Kroolo AI':                    'bg-mint',
   'GetCreatr AI':                 'bg-gold',
   'Coding Ninjas & GeeksforGeeks':'bg-cream',

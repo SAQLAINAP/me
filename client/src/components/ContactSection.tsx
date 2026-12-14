@@ -75,7 +75,7 @@ const ContactSection = () => {
             </ul>
 
             <div className="mt-8 pt-6 border-t-2 border-dashed border-sage text-xs text-ink/60 font-mono uppercase tracking-widest">
-              this site is SAQLAINAP — my personal handle. work / plivo enquiries welcome via email.
+              this site is SAQLAINAP — my personal handle. work enquiries welcome via email.
             </div>
           </motion.div>
         </div>

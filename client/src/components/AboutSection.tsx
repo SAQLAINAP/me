@@ -98,16 +98,18 @@ const AboutSection = () => {
           >
             <h3 className="font-condensed text-3xl mb-3 text-ink">Bio</h3>
             <p className="text-ink/80 leading-relaxed">
-              Forward Deployed Engineer intern at <span className="font-bold text-ink">Plivo</span>,
-              building AI-driven communication systems — an IVR platform, agentic query-resolution
-              chatbots, and an internal RAG knowledge system with n8n automations.
+              Forward Deployed Engineer at <span className="font-bold text-ink">Lyzr AI</span>,
+              taking AI agents from development to production for enterprise clients, and building
+              internal automation workflows and onboarding tools along the way.
             </p>
             <p className="mt-4 text-ink/80 leading-relaxed">
-              Also independently benchmarked 8 voice-AI vendors against real Plivo PSTN calls to
-              verify vendor-published WER, latency and cost under production conditions.
+              Before that, Forward Deployed Engineer at Plivo: an IVR platform, agentic
+              query-resolution chatbots, an internal RAG knowledge system with n8n automations, and
+              a benchmark of 8 voice-AI vendors against real PSTN calls to verify published WER,
+              latency and cost under production conditions.
             </p>
             <p className="mt-4 text-ink/80 leading-relaxed">
-              Prior work: product &amp; AI engineering internships at Kroolo AI and GetCreatr,
+              Earlier: product &amp; AI engineering internships at Kroolo AI and GetCreatr,
               CNCF open-source contributions, KCNA certified, and applied quantum-ML research on
               the side.
             </p>

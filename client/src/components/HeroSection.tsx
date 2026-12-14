@@ -203,9 +203,10 @@ const HeroSection = () => {
               transition={{ duration: 0.6, delay: 0.3 }}
               className="mt-6 max-w-2xl text-ink/70 leading-relaxed"
             >
-              Forward Deployed Engineer intern at <span className="font-bold text-ink">Plivo</span>,
-              building AI-driven comms — IVR, agentic chatbots, RAG knowledge systems and voice-vendor
-              benchmarking. Previously shipped product &amp; AI features at Kroolo AI and GetCreatr.
+              Forward Deployed Engineer at <span className="font-bold text-ink">Lyzr AI</span>,
+              taking AI agents from development to production for enterprise clients. Previously
+              built voice AI, agentic chatbots and RAG systems at Plivo, and shipped product &amp; AI
+              features at Kroolo AI and GetCreatr.
               CNCF KCNA · Shubhra Kar scholar.
             </motion.p>
 

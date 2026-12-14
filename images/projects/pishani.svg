@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g-pishani" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbd535"/>
+      <stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+    <pattern id="grid-pishani" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0 L0 0 0 40" fill="none" stroke="#14160d" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#g-pishani)"/>
+  <rect width="800" height="500" fill="url(#grid-pishani)"/>
+
+  <g transform="translate(480 80)" stroke="#14160d" stroke-width="3">
+    <!-- head -->
+    <circle cx="130" cy="170" r="85" fill="#fff4ec"/>
+    <circle cx="100" cy="180" r="8" fill="#14160d" stroke="none"/>
+    <circle cx="160" cy="180" r="8" fill="#14160d" stroke="none"/>
+    <path d="M100 215 Q130 240 160 215" fill="none" stroke-width="4" stroke-linecap="round"/>
+    <!-- phone on the forehead showing a word -->
+    <rect x="40" y="60" width="180" height="72" fill="#14160d"/>
+    <rect x="50" y="70" width="160" height="52" fill="#d1e030" stroke="none"/>
+    <rect x="72" y="88" width="116" height="8" fill="#14160d" stroke="none"/>
+    <rect x="96" y="102" width="68" height="6" fill="#14160d" stroke="none" opacity="0.55"/>
+    <!-- tilt arrows: down = correct, up = pass -->
+    <path d="M10 70 L10 120 M0 108 L10 122 L20 108" fill="none" stroke-width="4" stroke-linecap="round"/>
+    <path d="M250 122 L250 72 M240 84 L250 70 L260 84" fill="none" stroke-width="4" stroke-linecap="round"/>
+    <g stroke="none">
+      <rect x="0" y="290" width="260" height="30" fill="#14160d"/>
+      <text x="12" y="311" font-family="'JetBrains Mono',monospace" font-size="12" font-weight="700" fill="#9eef80">NOD DOWN · LOOK UP · PASS</text>
+    </g>
+  </g>
+
+  <!-- text plate -->
+  <g font-family="'Oswald','Arial Narrow',Impact,sans-serif">
+    <text x="60" y="220" fill="#14160d" opacity="0.75" font-size="14" letter-spacing="4" font-family="'JetBrains Mono',monospace">SAQLAINAP · ARENA</text>
+    <text x="60" y="290" fill="#14160d" font-size="70" font-weight="700">PISHANI</text>
+    <text x="60" y="330" fill="#14160d" opacity="0.9" font-size="22" font-family="'JetBrains Mono',monospace">phone on your forehead</text>
+    <rect x="60" y="360" width="80" height="5" fill="#14160d"/>
+  </g>
+</svg>

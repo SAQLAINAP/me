@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g-bobcall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f97316"/>
+      <stop offset="1" stop-color="#fbd535"/>
+    </linearGradient>
+    <pattern id="grid-bobcall" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0 L0 0 0 40" fill="none" stroke="#14160d" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#g-bobcall)"/>
+  <rect width="800" height="500" fill="url(#grid-bobcall)"/>
+
+  <g transform="translate(480 80)" stroke="#14160d" stroke-width="3">
+    <rect x="50" y="0" width="160" height="270" fill="#14160d"/>
+    <rect x="62" y="22" width="136" height="226" fill="#fff4ec" stroke="none"/>
+    <rect x="112" y="8" width="36" height="6" fill="#fff4ec" stroke="none" opacity="0.5"/>
+    <!-- tool-call card -->
+    <rect x="72" y="40" width="116" height="96" fill="#fbd535" stroke-width="2"/>
+    <rect x="82" y="52" width="60" height="8" fill="#14160d" stroke="none"/>
+    <rect x="82" y="70" width="96" height="6" fill="#14160d" stroke="none" opacity="0.55"/>
+    <rect x="82" y="84" width="80" height="6" fill="#14160d" stroke="none" opacity="0.55"/>
+    <rect x="82" y="98" width="90" height="6" fill="#14160d" stroke="none" opacity="0.55"/>
+    <!-- approve / reject -->
+    <rect x="72" y="152" width="116" height="38" fill="#d1e030" stroke-width="2"/>
+    <path d="M116 171 L126 181 L146 161" fill="none" stroke-width="5" stroke-linecap="round"/>
+    <rect x="72" y="200" width="116" height="38" fill="#ff5c5c" stroke-width="2"/>
+    <path d="M120 209 L140 229 M140 209 L120 229" fill="none" stroke-width="5" stroke-linecap="round"/>
+    <!-- signal arcs -->
+    <path d="M226 40 Q246 60 226 80 M236 26 Q268 60 236 94" fill="none" stroke-width="4" stroke-linecap="round"/>
+    <g stroke="none">
+      <rect x="0" y="290" width="260" height="30" fill="#14160d"/>
+      <text x="12" y="311" font-family="'JetBrains Mono',monospace" font-size="12" font-weight="700" fill="#9eef80">APPROVE · ALLOW TASK · REJECT</text>
+    </g>
+  </g>
+
+  <!-- text plate -->
+  <g font-family="'Oswald','Arial Narrow',Impact,sans-serif">
+    <text x="60" y="220" fill="#14160d" opacity="0.75" font-size="14" letter-spacing="4" font-family="'JetBrains Mono',monospace">SAQLAINAP · ARENA</text>
+    <text x="60" y="290" fill="#14160d" font-size="70" font-weight="700">BOBCALL</text>
+    <text x="60" y="330" fill="#14160d" opacity="0.9" font-size="22" font-family="'JetBrains Mono',monospace">approve from your phone</text>
+    <rect x="60" y="360" width="80" height="5" fill="#14160d"/>
+  </g>
+</svg>

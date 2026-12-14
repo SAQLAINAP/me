@@ -43,7 +43,7 @@ const NAMES = [
  *  └───────────────────────────────────────────────┘
  */
 const STATS = [
-  { k: 'Projects',       v: '18+',  tint: 'card-proj--lime' },
+  { k: 'Projects',       v: '22+',  tint: 'card-proj--lime' },
   { k: 'Hackathon wins', v: '8',    tint: 'card-proj--mint' },
   { k: 'CGPA',           v: '9.25', tint: 'card-proj--gold' },
 ];
